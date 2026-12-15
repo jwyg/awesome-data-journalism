@@ -115,8 +115,9 @@ Datasets
 * [data is plural](https://www.data-is-plural.com/) - "a weekly newsletter of useful/curious datasets"
 * [awesome public datasets
 ](https://github.com/awesomedata/awesome-public-datasets)
-* [r/datasets](https://www.reddit.com/r/datasets/)
 * [dataportals.org](https://dataportals.org/)
+* [r/datasets](https://www.reddit.com/r/datasets/)
+* [SaaS Facts](https://saasfacts.org/data/) - Open dataset for accountability reporting on SaaS pricing and security claims, with vendor quotes and check dates (CC BY 4.0).
 
 Data settings
 * [Data Biographies: Getting to Know Your Data](https://gijn.org/2017/03/27/data-biographies-getting-to-know-your-data/) - Heather Krause, Global Investigative Journalism Network
