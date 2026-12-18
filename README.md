@@ -117,6 +117,7 @@ Datasets
 ](https://github.com/awesomedata/awesome-public-datasets)
 * [r/datasets](https://www.reddit.com/r/datasets/)
 * [dataportals.org](https://dataportals.org/)
+* [Saudi Arabia AI Statistics 2026](https://saudiwe.com/data/) - CC BY 4.0 open dataset of 19 official Saudi AI indicators (registrations, awareness, adoption, companies, deals) with bilingual documentation.
 
 Data settings
 * [Data Biographies: Getting to Know Your Data](https://gijn.org/2017/03/27/data-biographies-getting-to-know-your-data/) - Heather Krause, Global Investigative Journalism Network
