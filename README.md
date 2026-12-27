@@ -309,6 +309,7 @@ Links to data journalism teams, sections, dedicated outlets and organisations.
 
 **[`^        back to top        ^`](#awesome-data-journalism)**
 
+* [NeutralWire](https://neutralwire.org) - free, open source (MIT) news reader that groups one story across left, centre and right outlets, shows a short framing summary for each side, and publishes a public JSON feed of the grouped stories for reuse
 * [Big List of Resources for Design, Data & Code](https://lenagroeger.com/resources/) - [Lena Groeger](https://lenagroeger.com)
 * [Teaching resources from Lam Thuy Vo](https://lamivo.com/teach/)
 * [List of data journalism resources from Global Investigative Journalism Network](https://gijn.org/data-journalism/) and [in Spanish](https://gijn.org/data-journalism/periodismo-de-datos/)
